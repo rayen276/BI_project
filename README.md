@@ -11,13 +11,13 @@ Conception et réalisation d'un **Data Warehouse (Lakehouse)** et d'un tableau d
   1. **Responsable national** (vue globale, régions, évolution)
   2. **Directeur d'établissement** (benchmarking vs national, compétences)
   3. **Expert pédagogique** (difficulté des exercices, compétences CT & SR)
-  4. **Responsable numérique** (connectivité, couverture 4G, zones fragiles)[cite: 3, 5, 6, 13, 15]
+  4. **Responsable numérique** (connectivité, couverture 4G, zones fragiles).
 
 ---
 
 ## 🛠️ Technologies utilisées
 * **Ingénierie des données** : Databricks, PySpark, Spark SQL, Delta Lake (Architecture Médaillon : Bronze / Silver / Gold)
-* **Visualisation & BI** : Power BI Desktop, Power Query, DAX[cite: 3, 13, 23]
+* **Visualisation & BI** : Power BI Desktop, Power Query, DAX.
 
 ---
 
@@ -26,14 +26,14 @@ Conception et réalisation d'un **Data Warehouse (Lakehouse)** et d'un tableau d
 2. **Silver** : Typage numérique, suppression des lignes parasites/incomplètes, déduplication `(candidat, task)` et rapprochement des identifiants en notation scientifique (`key15`).
 3. **Gold** : Modèle en constellation exporté pour Power BI (`bebras_gold.zip`) :
    * **Faits** : `fact_score_task` (72 186 lignes), `fact_competence` (62 118 lignes), `fact_equipe` (4 305 lignes), `fact_connectivite` (189 lignes).
-   * **Dimensions** : `dim_etablissement`, `dim_geographie`, `dim_equipe`, `dim_candidat`, `dim_task`, `dim_competence`, `dim_temps`.[cite: 2, 13, 15]
+   * **Dimensions** : `dim_etablissement`, `dim_geographie`, `dim_equipe`, `dim_candidat`, `dim_task`, `dim_competence`, `dim_temps`.
 
 ---
 
 ## 🚀 Installation & Exécution
 1. Importer les 3 fichiers CSV sources dans le volume Databricks : `/Volumes/workspace/bebras/raw/`.
 2. Exécuter le notebook `01_bronze.ipynb` pour générer les tables Delta (Bronze, Silver, Gold) et l'archive CSV `/Volumes/workspace/bebras/raw/bebras_gold.zip`.
-3. Ouvrir `BEBRAS_Rapport.pbix` dans **Power BI Desktop** et actualiser la source de données vers le dossier exporté.[cite: 1, 2, 13]
+3. Ouvrir `BEBRAS_Rapport.pbix` dans **Power BI Desktop** et actualiser la source de données vers le dossier exporté.
 
 ---
 
@@ -41,9 +41,9 @@ Conception et réalisation d'un **Data Warehouse (Lakehouse)** et d'un tableau d
 * `01_bronze.ipynb` : Pipeline ETL complet (PySpark / Delta Lake).
 * `BEBRAS_Rapport.pbix` : Tableau de bord Power BI interactif.
 * `livrable1 (1).pdf` : Cahier des charges décisionnel (KPI, BR, questions).
-* `livrable_2.pdf` : Conception du Data Warehouse (schéma, dictionnaire, règles qualité).[cite: 1, 2, 3, 11]
+* `livrable_2.pdf` : Conception du Data Warehouse (schéma, dictionnaire, règles qualité).
 
 ---
 
 
-* **Module** : Business Intelligence — **Classe** : II3-GL (2026-2027)[cite: 3, 23]
+* **Module** : Business Intelligence — **Classe** : II3-GL (2026-2027).

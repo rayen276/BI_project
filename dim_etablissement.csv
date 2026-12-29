@@ -1,0 +1,185 @@
+﻿etab_key,etab_nom,type_etab,secteur,geo_key,region,gouvernorat,code_postal,couverture,qualification,connexion,etat_connectivite,annee_connectivite,a_des_scores
+1,5 Septembre 1934 Moknine,Autre,Public ou non précisé,45,Monastir,Monastir,,2G/EDGE,Rurale,Connecté,Bonne,2017,0
+2,Club Life Skills Academy Sfax,Autre,Privé / associatif,55,Sfax,Sfax,3000,4G,Urbaine,Non renseignée,Bonne,2016,1
+3,Club Yasmine,Autre,Privé / associatif,5,Ben Arous,Ben Arous,,4G,Urbaine,Non renseignée,Bonne,2017,0
+4,Collège 2 Mars 1934 M'saken,Collège,Public ou non précisé,32,M'saken,Sousse,,3G/4G,Rurale,Non renseignée,Bonne,2017,0
+5,Collège 9 Avril,Collège,Public ou non précisé,38,Mel Bourguiba,Bizerte,,3G,Rurale,Non renseignée,Mauvaise,2017,0
+6,Collège Abou Baker Elgammoudi,Collège,Public ou non précisé,57,Sidi Bouzid,Sidi Bouzid,9100,4G,Urbaine,Connecté,Bonne,2016,1
+7,Collège Abdesslam Mokni,Collège,Public ou non précisé,45,Monastir,Monastir,5050,4G/2G,Urbaine,Connecté,Bonne,2016,1
+8,Collège Ibn Khaldoun,Collège,Public ou non précisé,63,Tozeur,Tozeur,,3G,Urbaine,Non renseignée,Mauvaise,2017,0
+9,Collège Ibn Ararfa Sfax,Collège,Public ou non précisé,55,Sfax,Sfax,3000,4G,Urbaine,Non renseignée,Bonne,2017,1
+10,Collège Chebbi Hammamet,Collège,Public ou non précisé,49,Nabeul,Nabeul,8050,4G,Urbaine,Non renseignée,Bonne,2017,1
+11,Collège Cité Romena,Collège,Public ou non précisé,65,Tunis,Tunis,2063,4G,Urbaine,Connecté,Bonne,2017,1
+12,Collège Cité Romena Nouvelle Madina3,Collège,Public ou non précisé,5,Ben Arous,Ben Arous,,4G,Urbaine,Non renseignée,Bonne,2017,0
+13,Collège Cité Erromana Nouvelle Madina3,Collège,Public ou non précisé,6,Ben Qrous,Ben Arous,2063,4G,Urbaine,Non renseignée,Bonne,2016,1
+14,Collège Habib Bougatfa,Collège,Public ou non précisé,49,Nabeul,Nabeul,8030,4G,Urbaine,Non renseignée,Bonne,2016,1
+15,Collège Habib Bourguiba,Collège,Public ou non précisé,55,Sfax,Sfax,3000,4G,Urbaine,Non renseignée,Bonne,2016,1
+16,Collège Hbib Bourguiba Sfax,Collège,Public ou non précisé,55,Sfax,Sfax,3000,4G,Urbaine,Non renseignée,Bonne,2017,1
+17,Collège Habib Chaâbouni,Collège,Public ou non précisé,55,Sfax,Sfax,3000,4G,Urbaine,Non renseignée,Bonne,2016,1
+18,Collège Habib Chaâbouni Sfax,Collège,Public ou non précisé,55,Sfax,Sfax,3000,4G,Urbaine,Non renseignée,Bonne,2017,1
+19,Collège Hbib Achour El Bustan,Collège,Public ou non précisé,55,Sfax,Sfax,3099,4G,Urbaine,Non renseignée,Bonne,2016,1
+20,Collège Hadi Wali Hammamet,Collège,Public ou non précisé,16,Hammamet,Nabeul,,4G,Urbaine,Non connecté,Bonne,2017,0
+21,Collège Ahmad Ayed Kaser Hellel,Collège,Public ou non précisé,26,Ksar Helel,Nabeul,,2G/3G,Rurale,Non renseignée,Mauvaise,2017,0
+22,Collège Houssin Belhaj Khaled,Collège,Public ou non précisé,55,Sfax,Sfax,,4G,Urbaine,Non renseignée,Bonne,2017,0
+23,Collège Khair Eddine Ghraiba,Collège,Public ou non précisé,55,Sfax,Sfax,,4G,Urbaine,Non renseignée,Bonne,2017,0
+24,Collège Ksar Hellal,Collège,Public ou non précisé,46,Monastir,Nabeul,5040,2G/3G,Rurale,Non renseignée,Mauvaise,2017,1
+25,Collège Ali Balhouane Sfax,Collège,Public ou non précisé,55,Sfax,Sfax,3000,4G,Urbaine,Non renseignée,Bonne,2016,1
+26,Collège Ali Bourguiba,Collège,Public ou non précisé,45,Monastir,Monastir,,4G,Urbaine,Non renseignée,Bonne,2017,0
+27,Collège Ali Kalsadi,Collège,Public ou non précisé,3,Beja,Beja,9000,3G/4G,Urbaine,Connecté,Bonne,2017,1
+28,Collège Ali Ennouri,Collège,Public ou non précisé,55,Sfax,Sfax,,4G,Urbaine,Non renseignée,Bonne,2017,0
+29,Collège Mahmoud Ben Dhia,Collège,Public ou non précisé,44,Moknine,Monastir,,2G/EDGE,Rurale,Connecté,Bonne,2017,0
+30,Collège Mohamed Mahfoudh,Collège,Public ou non précisé,55,Sfax,Sfax,3000,4G,Urbaine,Non renseignée,Bonne,2017,1
+31,Collège Nour Elmaaref,Collège,Public ou non précisé,55,Sfax,Sfax,3002,4G,Urbaine,Non renseignée,Bonne,2016,1
+32,Collège Pilote De Monastir,Collège,Public ou non précisé,45,Monastir,Monastir,5000,4G,Urbaine,Non renseignée,Bonne,2017,1
+33,Collège Pilote De Nabeul,Collège,Public ou non précisé,49,Nabeul,Nabeul,8000,4G,Urbaine,Connecté,Bonne,2016,1
+34,Collège Pilote De Sfax,Collège,Public ou non précisé,55,Sfax,Sfax,,4G,Urbaine,Connecté,Bonne,2017,0
+35,Collège Pilote Khayerddine Becha Sidi Bouzid,Collège,Public ou non précisé,57,Sidi Bouzid,Sidi Bouzid,9100,4G,Urbaine,Connecté,Bonne,2016,1
+36,Collège Pilote Megrine,Collège,Public ou non précisé,5,Ben Arous,Ben Arous,2024,4G,Urbaine,Non renseignée,Bonne,2016,1
+37,Collège Pilote Moncef Bey Nabeul,Collège,Public ou non précisé,49,Nabeul,Nabeul,8000,4G,Urbaine,Connecté,Bonne,2016,1
+38,Collège Pilote Monastir,Collège,Public ou non précisé,45,Monastir,Monastir,5000,4G/2G,Urbaine,Non connecté,Bonne,2016,1
+39,Collège Pilote Privé Kadat El Moustakbal Sidi Bouzid,Collège,Privé / associatif,57,Sidi Bouzid,Sidi Bouzid,9100,4G,Urbaine,Connecté,Bonne,2017,1
+40,Collège Pilote Privé Victor Hugo Sidi Bouzid,Collège,Privé / associatif,57,Sidi Bouzid,Sidi Bouzid,9100,2G/EDG/zone blanche,Rurale,Non connecté,Mauvaise,2017,1
+41,Collège Pilote Sfax,Collège,Public ou non précisé,55,Sfax,Sfax,3000,4G,Urbaine,Connecté,Bonne,2016,1
+42,Collège Pilote Tataouine,Collège,Public ou non précisé,62,Tataouine,Tataouine,3600,2G,Urbaine,Connecté,Bonne,2017,1
+43,Collège Privé 23/01/52 Beni Khalled,Collège,Privé / associatif,7,Beni Khalled,Nabeul,,2G/EDG/zone blanche,Rurale,Connecté,Bonne,2017,0
+44,Collège Privé L'idéale,Collège,Privé / associatif,11,Dar Chaaban El Fehri,Nabeul,8075,4G,Urbaine,Connecté,Bonne,2016,1
+45,Collège Privé El Ridha,Collège,Privé / associatif,45,Monastir,Monastir,,,,Non renseignée,Mauvaise,2017,0
+46,Collège Privé Nourelmaaref,Collège,Privé / associatif,55,Sfax,Sfax,,4G,Urbaine,Non renseignée,Bonne,2017,0
+47,Collège Rommila,Collège,Public ou non précisé,49,Nabeul,Nabeul,8000,4G,Urbaine,Non renseignée,Bonne,2016,1
+48,Collège Sayada,Collège,Public ou non précisé,54,Sayada,Sfax,,3G,Rurale,Non renseignée,Mauvaise,2017,0
+49,Collège Sidi Jdidi,Collège,Public ou non précisé,16,Hammamet,Nabeul,,3G,Rurale,Non renseignée,Mauvaise,2017,0
+50,Collège Sakiet Ezzit,Collège,Public ou non précisé,55,Sfax,Sfax,3000,4G,Urbaine,Non renseignée,Bonne,2016,1
+51,Collège Technique Bni Khaled,Collège,Public ou non précisé,49,Nabeul,Nabeul,8021,2G/3G,Rurale,Non renseignée,Mauvaise,2016,1
+52,Collège Technique Mateur,Collège,Public ou non précisé,34,Mateur,Bizerte,,3G,Rurale,Non renseignée,Mauvaise,2017,0
+53,Collège Taher Hadded,Collège,Public ou non précisé,49,Nabeul,Nabeul,8000,4G,Urbaine,Non renseignée,Bonne,2017,1
+54,Collège Taher Hadded Nabeul,Collège,Public ou non précisé,49,Nabeul,Nabeul,8000,4G,Urbaine,Connecté,Bonne,2017,1
+55,Collège Takelsa,Collège,Public ou non précisé,61,Takelsa,Nabeul,,2G/EDG/zone blanche,Rurale,Non renseignée,Mauvaise,2017,0
+56,Collège Et Lycée Pilote Beja,Collège,Public ou non précisé,3,Beja,Beja,9000,4G,Urbaine,Non renseignée,Bonne,2017,1
+57,Collège Victor Hugo,Collège,Public ou non précisé,49,Nabeul,Nabeul,8090,4G,Urbaine,Non renseignée,Bonne,2016,1
+58,Collège Avenue Habib Bourguiba Sfax,Collège,Public ou non précisé,55,Sfax,Sfax,3000,4G,Urbaine,Non renseignée,Bonne,2017,1
+59,École Numérique,École,Public ou non précisé,39,Menzel Bou Zelfa,Nabeul,,3G,Rurale,Non renseignée,Mauvaise,2017,0
+60,École Anathol France,École,Public ou non précisé,55,Sfax,Sfax,,4G,Urbaine,Non renseignée,Bonne,2017,0
+61,École Primaire 2 Mars 1934 Menzel Chaker,École,Public ou non précisé,40,Menzel Chaker,Sfax,3020,3G,Rurale,Non renseignée,Mauvaise,2017,1
+62,École Primaire 2 Mars 34 Elmourouj1,École,Public ou non précisé,5,Ben Arous,Ben Arous,2074,4G,Urbaine,Non renseignée,Bonne,2016,1
+63,École Primaire 2 Mars34 Mourouj1,École,Public ou non précisé,47,Mourouj,Ben Arous,,4G,Urbaine,Non renseignée,Bonne,2017,0
+64,École Primaire 2 Mars Elmourouj1,École,Public ou non précisé,5,Ben Arous,Ben Arous,2074,4G,Urbaine,Non renseignée,Bonne,2016,1
+65,École Primaire Bougataf2 Bizerte,École,Public ou non précisé,10,Bizerte,Bizerte,7003,4G,Urbaine,Non renseignée,Bonne,2016,1
+66,École Primaire Ben Aoun 2,École,Public ou non précisé,57,Sidi Bouzid,Sidi Bouzid,9120,4G,Urbaine,Non renseignée,Bonne,2016,1
+67,École Primaire Bourguiba,École,Public ou non précisé,33,Mahdia,Mahdia,5180,4G,Urbaine,Non renseignée,Bonne,2016,1
+68,École Primaire Bourguiba Ksour Essef,École,Public ou non précisé,29,Ksour Essef,Mahdia,,2G/3G,Rurale,Non renseignée,Mauvaise,2017,0
+69,École Primaire Bouzaine,École,Public ou non précisé,55,Sfax,Sfax,3000,,,Non renseignée,Mauvaise,2016,1
+70,École Primaire Cité De La Santé,École,Public ou non précisé,2,Ariana,Ariana,2073,4G,Urbaine,Connecté,Bonne,2017,1
+71,Ecole Primaire Cite Sucre1,École,Public ou non précisé,3,Beja,Beja,9000,3G/4G,Urbaine,Connecté,Bonne,2017,1
+72,École Primaire Gsasmia Sbeitla,École,Public ou non précisé,22,Kasserine,Kasserine,,2G,Rurale,Non connecté,Mauvaise,2017,0
+73,École Primaire Hbib Bourguiba Kebili,École,Public ou non précisé,23,Kebili,Kebili,4200,EDGE/ zone blanche,Urbaine,Non connecté,Mauvaise,2017,1
+74,École Primaire Hay El Fol Bayrem Ettounsi Mourouj 5,École,Public ou non précisé,48,Mourouj5,Tunis,,4G,Urbaine,Non renseignée,Bonne,2017,0
+75,École Primaire Leaders,École,Privé / associatif,60,Sousse,Sousse,4070,4G,Urbaine,Non renseignée,Bonne,2016,1
+76,École Primaire Elfath,École,Public ou non précisé,65,Tunis,Tunis,1000,4G,Urbaine,Connecté,Bonne,2016,1
+77,École Primaire El Faouez 1 Elmourouj 5,École,Public ou non précisé,5,Ben Arous,Ben Arous,,4G,Urbaine,Non renseignée,Bonne,2017,0
+78,École Primaire El Gobba Manzil Timim,École,Public ou non précisé,42,Menzel Temim,Nabeul,,2G/EDG/zone blanche,Rurale,Connecté,Bonne,2017,0
+79,École Primaire Almaarifa,École,Public ou non précisé,57,Sidi Bouzid,Sidi Bouzid,9100,4G,Urbaine,Non renseignée,Bonne,2017,1
+80,École Primaire El Nawabigh,École,Public ou non précisé,30,Ksour Essef Mahdia,Mahdia,5180,,,Non renseignée,Mauvaise,2017,1
+81,École Primaire Les Immeubles,École,Public ou non précisé,65,Tunis,Tunis,,4G,Urbaine,Non renseignée,Bonne,2017,0
+82,École Primaire Ennajah Sousse Erriadh,École,Public ou non précisé,60,Sousse,Sousse,4023,4G,Urbaine,Non renseignée,Bonne,2016,1
+83,École Primaire Route De La Soukra,École,Public ou non précisé,64,Tunis,Ariana,2045,4G,Urbaine,Non renseignée,Bonne,2016,1
+84,École Primaire Essalem Cite Riadh Sousse,École,Public ou non précisé,60,Sousse,Sousse,4023,4G,Urbaine,Non renseignée,Bonne,2017,1
+85,École Primaire Essrandi Djerba,École,Public ou non précisé,37,Mednine,Medenine,,3G,Rurale,Non renseignée,Mauvaise,2017,0
+86,École Primaire Taeib Elmhiri,École,Public ou non précisé,57,Sidi Bouzid,Sidi Bouzid,9100,3G,Urbaine,Non renseignée,Mauvaise,2016,1
+87,École Préparatoire 3 Jan 1934 Ksar Hellal,École,Public ou non précisé,45,Monastir,Monastir,5070,2G/EDGE,Rurale,Connecté,Bonne,2016,1
+88,École Préparatoire 5 Septembre Moknine,École,Public ou non précisé,44,Moknine,Monastir,,2G/EDGE,Rurale,Connecté,Bonne,2017,0
+89,École Préparatoire Abdesslam Mokni,École,Public ou non précisé,44,Moknine,Monastir,5050,2G/EDGE,Rurale,Connecté,Bonne,2016,1
+90,École Préparatoire Bembla,École,Public ou non précisé,45,Monastir,Monastir,5021,2G/EDGE,Rurale,Connecté,Bonne,2016,1
+91,École Préparatoire Béni Khadache,École,Public ou non précisé,36,Medenine,Medenine,,3G,Rurale,Non renseignée,Mauvaise,2017,0
+92,École Préparatoire Ibn Khaldoun 4,École,Public ou non précisé,65,Tunis,Tunis,2062,4G,Urbaine,Non renseignée,Bonne,2017,1
+93,École Préparatoire Borj Louzir,École,Public ou non précisé,59,"Soukra, Ariana",Ariana,2073,4G,Urbaine,Connecté,Bonne,2016,1
+94,École Préparatoire Cebbala,École,Public ou non précisé,57,Sidi Bouzid,Sidi Bouzid,9100,3G,Urbaine,Non renseignée,Mauvaise,2017,1
+95,École Préparatoire Cité Essalama,École,Public ou non précisé,65,Tunis,Tunis,1001,4G,Urbaine,Non renseignée,Bonne,2016,1
+96,École Préparatoire De Bennane,École,Public ou non précisé,45,Monastir,Monastir,,4G,Urbaine,Non renseignée,Bonne,2017,0
+97,École Préparatoire Habib Bougatfa,École,Public ou non précisé,49,Nabeul,Nabeul,8030,4G,Urbaine,Non renseignée,Bonne,2016,1
+98,École Préparatoire Hbib Bourguiba,École,Public ou non précisé,55,Sfax,Sfax,,4G,Urbaine,Non renseignée,Bonne,2017,0
+99,École Préparatoire El-golâa,École,Public ou non précisé,12,El Gol����a Kebili,Kebili,4234,4G/3G,Rurale,Non renseignée,Bonne,2016,1
+100,École Préparatoire Ali Ennouri,École,Public ou non précisé,55,Sfax,Sfax,3013,,,Non renseignée,Mauvaise,2016,1
+101,École Préparatoire Mahmoud Ben Dhia Moknine,École,Public ou non précisé,44,Moknine,Monastir,5050,2G/EDGE,Rurale,Connecté,Bonne,2017,1
+102,École Préparatoire Menzel Kamel,École,Public ou non précisé,45,Monastir,Monastir,5013,3G,Rurale,Non renseignée,Mauvaise,2017,1
+103,École Préparatoire Amiret Fhoul,École,Public ou non précisé,1,Amiret Fhoul- Moknine,Monastir,,3G/4G,Rurale,Non renseignée,Bonne,2017,0
+104,École Préparatoire Mustapha Khraef,École,Public ou non précisé,20,Jendouba,Jendouba,,3G/4G,Urbaine,Connecté,Bonne,2017,0
+105,École Préparatoire Mustapha Khraef Jendouba,École,Public ou non précisé,20,Jendouba,Jendouba,,3G/4G,Urbaine,Connecté,Bonne,2017,0
+106,École Préparatoire Mzawgha,École,Public ou non précisé,45,Monastir,Monastir,,2G/3G,Rurale,Non renseignée,Mauvaise,2017,0
+107,École Préparatoire Place Des Martyrs,École,Public ou non précisé,49,Nabeul,Nabeul,,4G,Urbaine,Non renseignée,Bonne,2017,0
+108,École Préparatoire Privé Voltaire,École,Privé / associatif,28,Ksar Hellel,Nabeul,,2G/3G,Rurale,Non renseignée,Mauvaise,2017,0
+109,École Preparatoire Rainine,École,Public ou non précisé,43,Menzel Tmim,Nabeul,,2G/EDG/zone blanche,Rurale,Connecté,Bonne,2017,0
+110,École Préparatoire Sayada,École,Public ou non précisé,53,Sayada,Monastir,5035,2G/EDGE,Rurale,Non connecté,Mauvaise,2016,1
+111,École Préparatoire Tahar Hadded Moknine,École,Public ou non précisé,45,Monastir,Monastir,5050,2G/EDGE,Rurale,Connecté,Bonne,2016,1
+112,École Préparatoire Av Bourguiba El Mahdia,École,Public ou non précisé,33,Mahdia,Mahdia,,3G,Urbaine,Connecté,Bonne,2017,0
+113,École Préparatoire Avicenne,École,Public ou non précisé,57,Sidi Bouzid,Sidi Bouzid,9100,3G,Urbaine,Non renseignée,Mauvaise,2017,1
+114,École Préparatoire Ezdihar Gabès,École,Public ou non précisé,14,Gab����s,Gabes,6000,4G,Urbaine,Non renseignée,Bonne,2017,1
+115,École Prépatratoire Ibn Khaldoun4,École,Public ou non précisé,65,Tunis,Tunis,2062,,,Non renseignée,Mauvaise,2017,1
+116,École Privé Amal Elnajeh Madina Jadida,École,Privé / associatif,5,Ben Arous,Ben Arous,,4G,Urbaine,Non renseignée,Bonne,2017,0
+117,École Privée Errayhane Sfax,École,Privé / associatif,55,Sfax,Sfax,,4G,Urbaine,Non renseignée,Bonne,2017,0
+118,Centre Urbain Nord,Autre,Public ou non précisé,2,Ariana,Ariana,1004,4G,Urbaine,Connecté,Bonne,2017,1
+119,Crefoc Nabeul,Autre,Public ou non précisé,49,Nabeul,Nabeul,8000,4G,Urbaine,Non renseignée,Bonne,2016,1
+120,Cripe Sfax,Autre,Public ou non précisé,55,Sfax,Sfax,3000,3G/4G,Urbaine,Non connecté,Bonne,2016,1
+121,Khmais Elhajri,Autre,Public ou non précisé,20,Jendouba,Jendouba,,3G/4G,Urbaine,Connecté,Bonne,2017,0
+122,Elbeyen School,Autre,Privé / associatif,65,Tunis,Tunis,1030,4G,Urbaine,Connecté,Bonne,2017,1
+123,Lycée 20 Mars Sers Kef,Lycée,Public ou non précisé,24,Kef,Kef,7180,3G,Urbaine,Non renseignée,Mauvaise,2017,1
+124,Lycée 2 Mars 1934 Ksarhellal,Lycée,Public ou non précisé,28,Ksar Hellel,Nabeul,,2G/3G,Rurale,Non renseignée,Mauvaise,2017,0
+125,Lycée Beb Elkhadhra Tunis,Lycée,Public ou non précisé,65,Tunis,Tunis,,4G,Urbaine,Non renseignée,Bonne,2017,0
+126,Lycée Bechir Nabheni H-lif,Lycée,Public ou non précisé,15,Hammam-lif,Ben Arous,2050,4G,Urbaine,Non renseignée,Bonne,2017,1
+127,Lycée Bekalta,Lycée,Public ou non précisé,4,Bekalta,Monastir,,2G/EDGE,Rurale,Connecté,Bonne,2017,0
+128,Lycée Abul Kacem Chebbi Ksour Essef,Lycée,Public ou non précisé,29,Ksour Essef,Mahdia,,2G/3G,Rurale,Non renseignée,Mauvaise,2017,0
+129,Lycée Ibn Mandhour,Lycée,Public ou non précisé,5,Ben Arous,Ben Arous,,4G,Urbaine,Non renseignée,Bonne,2017,0
+130,Lycée Ibn Arafa,Lycée,Public ou non précisé,57,Sidi Bouzid,Sidi Bouzid,9100,3G,Urbaine,Non renseignée,Mauvaise,2016,1
+131,Lycée Bir Lahmar,Lycée,Public ou non précisé,9,Bir Lahmar,Tataouine,,3G,Rurale,Non renseignée,Mauvaise,2017,0
+132,Lycée Chebbi Fériana,Lycée,Public ou non précisé,21,Kasseren,Kasserine,,2G,Rurale,Non connecté,Mauvaise,2017,0
+133,Lycée Chawki Ennasri,Lycée,Public ou non précisé,57,Sidi Bouzid,Sidi Bouzid,9100,3G,Urbaine,Non renseignée,Mauvaise,2017,1
+134,Lycée Oued Meliz,Lycée,Public ou non précisé,50,Oued Meliz,Beja,8115,EDGE/ zone blanche,Rurale,Non connecté,Mauvaise,2016,1
+135,Lycée Dar Chaaban Elfehri,Lycée,Public ou non précisé,49,Nabeul,Nabeul,5011,4G,Urbaine,Non renseignée,Bonne,2016,1
+136,Lycée Fouchana Route Sidi Hssine,Lycée,Public ou non précisé,65,Tunis,Tunis,,3G,Urbaine,Non renseignée,Mauvaise,2017,0
+137,Lycée Farhat Hached M'saken,Lycée,Public ou non précisé,32,M'saken,Sousse,,3G/4G,Rurale,Non renseignée,Bonne,2017,0
+138,Lycée Fattouma Bourguiba,Lycée,Public ou non précisé,45,Monastir,Monastir,5000,2G/EDGE,Rurale,Connecté,Bonne,2016,1
+139,Lycée Jemmal 1,Lycée,Public ou non précisé,19,Jemmal,Monastir,5020,3G/4G,Urbaine,Non renseignée,Bonne,2016,1
+140,Lycée Kairouan,Lycée,Public ou non précisé,52,Route Haffouz3100,Kairouan,3100,,,Non renseignée,Mauvaise,2016,1
+141,Lycée Ksibet Médiouni,Lycée,Public ou non précisé,45,Monastir,Monastir,5031,4G/2G,Urbaine,Connecté,Bonne,2016,1
+142,Lycée Ksour Essef,Lycée,Public ou non précisé,29,Ksour Essef,Mahdia,,2G/3G,Rurale,Non renseignée,Mauvaise,2017,0
+143,Lycée Ali Belhouan Beja,Lycée,Public ou non précisé,3,Beja,Beja,9000,4G,Urbaine,Non renseignée,Bonne,2017,1
+144,Lycée El Amra,Lycée,Public ou non précisé,55,Sfax,Sfax,,4G,Urbaine,Non renseignée,Bonne,2017,0
+145,Lycée Lamta,Lycée,Public ou non précisé,31,Lamta,Monastir,,,,Non renseignée,Mauvaise,2017,0
+146,Lycée L'aouina,Lycée,Public ou non précisé,65,Tunis,Tunis,,4G,Urbaine,Connecté,Bonne,2017,0
+147,Lycée Menzel Jmil,Lycée,Public ou non précisé,41,Menzel Jemil,Bizerte,7080,4G,Rurale,Non renseignée,Bonne,2017,1
+148,Lycée Omar Kalcheni Beja,Lycée,Public ou non précisé,3,Beja,Beja,9000,,,Non renseignée,Mauvaise,2017,1
+149,Lycée Mazzouna,Lycée,Public ou non précisé,57,Sidi Bouzid,Sidi Bouzid,9150,3G,Urbaine,Non renseignée,Mauvaise,2016,1
+150,La Coupole,Autre,Public ou non précisé,55,Sfax,Sfax,3000,3G/4G,Urbaine,Non renseignée,Bonne,2016,1
+151,Lycée Pilote Hammam-lif,Lycée,Public ou non précisé,15,Hammam-lif,Ben Arous,2050,4G,Urbaine,Non renseignée,Bonne,2016,1
+152,Lycée Pilote Mednine,Lycée,Public ou non précisé,37,Mednine,Medenine,,3G,Urbaine,Connecté,Bonne,2017,0
+153,Lycée Pilote Sidi Bouzid,Lycée,Public ou non précisé,57,Sidi Bouzid,Sidi Bouzid,9100,4G,Urbaine,Connecté,Bonne,2016,1
+154,Lycée Pilote Sfax,Lycée,Public ou non précisé,55,Sfax,Sfax,3000,,,Non renseignée,Mauvaise,2017,1
+155,Lycée Rajiche,Lycée,Public ou non précisé,51,Rajiche,Mahdia,,4G,Urbaine,Non renseignée,Bonne,2017,0
+156,Lycée Rue Ali Belhouane,Lycée,Public ou non précisé,49,Nabeul,Nabeul,,4G,Urbaine,Non renseignée,Bonne,2017,0
+157,Lycée Rue Taieb Mhiri Nabeul,Lycée,Public ou non précisé,49,Nabeul,Nabeul,8000,4G,Urbaine,Non renseignée,Bonne,2017,1
+158,Lycée Route De La Plage Soliman,Lycée,Public ou non précisé,49,Nabeul,Nabeul,8020,4G,Urbaine,Non renseignée,Bonne,2016,1
+159,Lycée Secondaire Ibn Sina,Lycée,Public ou non précisé,33,Mahdia,Mahdia,,4G,Urbaine,Non renseignée,Bonne,2017,0
+160,Lycée Secondaire Dar Chabanne El Fehri,Lycée,Public ou non précisé,49,Nabeul,Nabeul,8011,4G,Urbaine,Non renseignée,Bonne,2016,1
+161,Lycée Secondaire Guellala Djerba,Lycée,Public ou non précisé,36,Medenine,Medenine,,3G,Rurale,Non renseignée,Mauvaise,2017,0
+162,Lycée Secondaire Jammel,Lycée,Public ou non précisé,17,Jammel,Monastir,,3G,Rurale,Non renseignée,Mauvaise,2017,0
+163,Lycée Secondaire Elkrib,Lycée,Public ou non précisé,58,Siliana,Siliana,6120,3G,Urbaine,Non renseignée,Mauvaise,2017,1
+164,Lycée Secondaire Matmata Nouvelle,Lycée,Public ou non précisé,35,Matmata,Matmata,6044,2G,Rurale,Non renseignée,Mauvaise,2017,1
+165,Lycée Secondaire Sayada,Lycée,Public ou non précisé,45,Monastir,Monastir,5053,2G/EDGE,Rurale,Connecté,Bonne,2016,1
+166,Lycée Sidi Alouan,Lycée,Public ou non précisé,56,Sidi Alouan,Mahdia,,2G/EDGE,Rurale,Non renseignée,Mauvaise,2017,0
+167,Lycée Azaiz Elkhouja Kélibia,Lycée,Public ou non précisé,49,Nabeul,Nabeul,8090,2G/EDG/zone blanche,Rurale,Connecté,Bonne,2017,1
+168,"Alemtiez ""the Excellence College""",Autre,Public ou non précisé,10,Bizerte,Bizerte,,4G,Urbaine,Non renseignée,Bonne,2017,0
+169,Les Petits Génies De La Tunisie,Autre,Privé / associatif,5,Ben Arous,Ben Arous,2036,4G,Urbaine,Non renseignée,Bonne,2017,1
+170,Informatics Tunisian Association,Autre,Privé / associatif,45,Monastir,Monastir,5000,2G/EDGE,Rurale,Connecté,Bonne,2016,1
+171,International Private School Mahdia,Autre,Privé / associatif,33,Mahdia,Mahdia,,4G,Urbaine,Non renseignée,Bonne,2017,0
+172,E P Ibn Khouldoun Bouhlel,École,Public ou non précisé,63,Tozeur,Tozeur,2200,2G/3G,Urbaine,Non renseignée,Mauvaise,2017,1
+173,E.p Bir El Bey,École,Public ou non précisé,8,Bir El Bey,Tozeur,,2G/3G,Urbaine,Non renseignée,Mauvaise,2017,0
+174,Ep Cité Olympique,École,Public ou non précisé,21,Kasseren,Kasserine,1200,2G/3G,Urbaine,Connecté,Bonne,2016,1
+175,E.p Frahat Hached Hammamet,École,Public ou non précisé,16,Hammamet,Nabeul,,4G,Urbaine,Non renseignée,Bonne,2017,0
+176,E.p.ahmed Ayed,École,Public ou non précisé,27,Ksar Hellal,Nabeul,,2G/3G,Rurale,Non renseignée,Mauvaise,2017,0
+177,E.p Ksar Hellal,École,Public ou non précisé,46,Monastir,Nabeul,,2G/3G,Rurale,Non renseignée,Mauvaise,2017,0
+178,Ep Mahmoud Ben Dhia Moknine,École,Public ou non précisé,44,Moknine,Monastir,,2G/EDGE,Rurale,Connecté,Bonne,2017,0
+179,E.p Moustapha Khrayef Jendouba,École,Public ou non précisé,20,Jendouba,Jendouba,8100,3G/4G,Urbaine,Connecté,Bonne,2017,1
+180,Ep Rajich,École,Public ou non précisé,33,Mahdia,Mahdia,5121,4G,Urbaine,Non renseignée,Bonne,2016,1
+181,République Ezzahra,Autre,Public ou non précisé,13,Ezzahra,Ben Arous,2034,4G,Urbaine,Non renseignée,Bonne,2017,1
+182,Route Lakagnia Jbal Jloud,Autre,Public ou non précisé,18,Jbal Jloud,Tunis,1002,4G,Urbaine,Non renseignée,Bonne,2016,1
+183,Scholar Center Chihia,Autre,Public ou non précisé,55,Sfax,Sfax,,4G,Urbaine,Non renseignée,Bonne,2017,0
+184,Sarah School,Autre,Privé / associatif,25,Kelibia,Nabeul,8090,2G,Rurale,Non renseignée,Mauvaise,2017,1

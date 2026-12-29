@@ -1,0 +1,10 @@
+﻿competence_key,code,competence_ct,sr_dimension,sr_sous_competence
+1,reformulating_problem,Reformulating problem,Hypothetico-deductive reasoning,Design and modeling an experiment or system
+2,recursive,Recursive,Experimental Design,Identifying regularities in pattern of data
+3,abstraction_and_modeling,Abstraction and modeling,Experimental Design,Design and modeling an experiment or system
+4,decomposition,Decomposition,Experimental Design,Reformulating problem
+5,evaluating,Evaluating,Hypothetico-deductive reasoning,Inference
+6,hypothesis_generation,Hypothesis generation,Hypothetico-deductive reasoning,Predicting result and hypothesis generation
+7,heuristic_reasoning,Heuristic reasoning,Quantitative data analysis,Probabilistic reasoning
+8,data_management_processing,Data management-processing,Data analysis,Graphing
+9,data_management_representation,Data management-Representation,Data analysis,Correlational analysis
